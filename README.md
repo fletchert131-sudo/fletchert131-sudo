@@ -6,7 +6,7 @@ I build AI-native tools for finance and business intelligence — systems where 
 
 ## Projects
 
-### [Quarry](https://github.com/fletchert131-sudo/signal-league-table) — AI Stock Screener · [Live →](https://website-olive-tau-95.vercel.app)
+### [Quarry](https://github.com/fletchert131-sudo/quarry) — AI Stock Screener · [Live →](https://website-olive-tau-95.vercel.app)
 Screens ~800 US equities weekly using a 4-component scoring model (growth, quality, valuation, market signals). Top 50 published to a public league table with rank movement tracking. Claude generates on-demand investment theses from SEC 10-K filings (RAG).
 
 **Stack:** Python · SEC EDGAR · yFinance · Claude · Next.js · Vercel
