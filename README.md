@@ -1,51 +1,52 @@
-# Hi, I'm Tom Fletcher
-
-I build AI-native tools for finance and business intelligence — systems where Python pipelines handle data, Claude handles reasoning, and the outputs live somewhere useful.
-
----
-
-## Projects
-
-### [Quarry](https://github.com/fletchert131-sudo/quarry) — AI Stock Screener · [Live →](https://website-olive-tau-95.vercel.app)
-Screens ~800 US equities weekly using a 4-component scoring model (growth, quality, valuation, market signals). Top 50 published to a public league table with rank movement tracking. Claude generates on-demand investment theses from SEC 10-K filings (RAG).
-
-**Stack:** Python · SEC EDGAR · yFinance · Claude · Next.js · Vercel
+<h1 align="center">Tom Fletcher</h1>
+<p align="center"><em>AI-native systems engineer — I build autonomous software that reasons, decides, and ships on its own.</em></p>
 
 ---
 
-### [Brand Intelligence Newsletter](https://github.com/fletchert131-sudo/brand-intelligence-newsletter) — AI-Powered News Digest
-Monitors news coverage of specified brands, enriches articles with Claude (relevance scoring, signal extraction), and distributes formatted HTML email digests on a weekly schedule.
+I design **agentic systems** where deterministic code and large-language-model reasoning are cleanly separated: Python pipelines move and validate data, Claude handles judgement and orchestration, and the output lands somewhere that earns its keep. The result is software that runs unattended, recovers from bad input gracefully, and scales from one user to ten thousand on the same architecture.
 
-**Stack:** Python · Claude · Gmail SMTP · WAT framework
-
----
-
-### [LFC Sponsorship Signal Dashboard](https://github.com/fletchert131-sudo/lfc-signals) — Commercial Intelligence
-Tracks commercial sponsorship signals and partnership intelligence for a Premier League football club.
+My work spans the full stack of an AI-native operation — a fleet of specialised Claude agents that build, review, and harden production code overnight under a budget ledger; RAG pipelines grounded in primary-source filings; and conversion-focused Next.js front-ends with bespoke design systems. No templates, no AI-default look.
 
 ---
 
-### [LFC Campaign Benchmarks](https://github.com/fletchert131-sudo/lfc-benchmarks) — Social Media Analytics
-Social media campaign benchmarking dashboard for measuring partnership performance.
+## Selected work
+
+### [Quarry](https://github.com/fletchert131-sudo/quarry) — autonomous equity research engine
+Screens ~800 US equities every week through a four-factor scoring model (growth · quality · valuation · market signal), publishes a live, rank-tracked league table, and generates on-demand investment theses straight from SEC 10-K filings via a retrieval-augmented Claude pipeline.
+**Python · SEC EDGAR · yFinance · Claude · Next.js · Vercel**
+
+### [Agent Foundry](https://github.com/fletchert131-sudo/agent-foundry) — multi-agent build system
+A gated team of specialised Claude agents (engineer, designer, critic, security, product-tester) that take work from spec to shipped against an explicit quality bar — code review, security audit, and a real user-flow test before anything is called done.
+**Claude Agent SDK · TypeScript · orchestration**
+
+### [a11ygent](https://github.com/fletchert131-sudo/a11ygent) — EU accessibility-compliance platform
+Automated WCAG / European Accessibility Act auditing — crawls a site, evaluates against the standard, and produces a remediation report ahead of the EAA enforcement deadline.
+**Python · crawler · compliance engine**
+
+### [Brand Intelligence Newsletter](https://github.com/fletchert131-sudo/brand-intelligence-newsletter) — AI news-monitoring digest
+Monitors coverage of named brands, enriches each article with Claude (relevance scoring, signal extraction), and ships a formatted HTML digest on schedule.
+**Python · Claude · Gmail SMTP**
 
 ---
 
 ## How I build
 
-Most of my projects follow the **WAT framework** — Workflows, Agents, Tools:
+Every system follows a strict separation I call **Workflows · Agents · Tools**:
 
-- **Workflows** (Markdown SOPs) define what needs to happen
-- **Agents** (Claude) handle reasoning and orchestration
-- **Tools** (Python scripts) handle deterministic execution
+| Layer | Role | Built with |
+|-------|------|-----------|
+| **Workflows** | Markdown SOPs that define *what* must happen | Versioned runbooks |
+| **Agents** | Reasoning, judgement, orchestration | Claude / Anthropic API |
+| **Tools** | Deterministic, testable execution | Python · TypeScript |
 
-Keeping AI reasoning separate from code execution is what makes these systems reliable in production.
+Keeping reasoning out of the code path — and the code path out of the reasoning — is what makes these systems reliable enough to run in production without a human watching.
 
 ---
 
 ## Stack
 
-`Python` `Next.js` `TypeScript` `Claude / Anthropic API` `SEC EDGAR` `RAG` `Vercel`
+`Python` · `TypeScript` · `Next.js` · `Claude / Anthropic API` · `Claude Agent SDK` · `RAG` · `SEC EDGAR` · `Supabase` · `Vercel`
 
 ---
 
-*Building at the intersection of AI and financial/commercial intelligence. Open to consulting on AI-native tooling.*
+<p align="center"><em>Building at the intersection of autonomous agents and real-world finance &amp; commercial intelligence. Open to consulting on AI-native systems.</em></p>
