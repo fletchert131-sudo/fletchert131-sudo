@@ -25,11 +25,6 @@ Tracks commercial sponsorship signals and partnership intelligence for a Premier
 
 ---
 
-### [LFC Campaign Benchmarks](https://github.com/fletchert131-sudo/lfc-benchmarks) — Social Media Analytics
-Social media campaign benchmarking dashboard for measuring partnership performance.
-
----
-
 ## How I build
 
 Most of my projects follow the **WAT framework** — Workflows, Agents, Tools:
