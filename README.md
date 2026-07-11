@@ -1,45 +1,47 @@
 <h1 align="center">Tom Fletcher</h1>
-<p align="center"><em>AI-native systems engineer — I build autonomous software that reasons, decides, and ships on its own.</em></p>
+<p align="center"><em>Founder of <a href="https://pulsarai.co.uk">Pulsar</a>, an AI implementation agency for UK businesses.</em></p>
 
 ---
 
-I design **agentic systems** where deterministic code and large-language-model reasoning are cleanly separated: Python pipelines move and validate data, Claude handles judgement and orchestration, and the output lands somewhere that earns its keep. The result is software that runs unattended, recovers from bad input gracefully, and scales from one user to ten thousand on the same architecture.
+I founded Pulsar to help established UK businesses put AI to work properly. An engagement starts with education on what AI can genuinely do for your business, then a full audit of how the work runs today, then the quick wins you can implement immediately, and from there the agent systems that carry real workload. Digital redesign is part of the engagement when you want it.
 
-My work spans the full stack of an AI-native operation — a fleet of specialised Claude agents that build, review, and harden production code overnight under a budget ledger; RAG pipelines grounded in primary-source filings; and conversion-focused Next.js front-ends with bespoke design systems. No templates, no AI-default look.
+The engineering behind that has one rule: **every number a customer relies on is computed by deterministic, tested code.** The AI drafts, interprets and orchestrates around that spine, and anything that posts, prices, pays or sends waits for a human yes. That is what makes these systems safe to run unattended.
 
 ---
 
 ## Selected work
 
-### [Quarry](https://github.com/fletchert131-sudo/quarry) — autonomous equity research engine
-Screens ~800 US equities every week through a four-factor scoring model (growth · quality · valuation · market signal), publishes a live, rank-tracked league table, and generates on-demand investment theses straight from SEC 10-K filings via a retrieval-augmented Claude pipeline.
-**Python · SEC EDGAR · yFinance · Claude · Next.js · Vercel**
+The production systems below are proof of how I build. They live in private repositories alongside client work; a walkthrough is available on request.
 
-### [Agent Foundry](https://github.com/fletchert131-sudo/agent-foundry) — multi-agent build system
-A gated team of specialised Claude agents (engineer, designer, critic, security, product-tester) that take work from spec to shipped against an explicit quality bar — code review, security audit, and a real user-flow test before anything is called done.
+### Quarry · autonomous equity research engine
+Screens ~800 US equities every week through a four-factor scoring model (growth · quality · valuation · market signal), publishes a rank-tracked league table, and generates investment theses from SEC 10-K filings through a retrieval-augmented Claude pipeline.
+**Python · SEC EDGAR · Claude · Next.js · Vercel**
+
+### Agent Foundry · multi-agent build system
+A gated team of specialised Claude agents (engineer, designer, critic, security, product tester) that takes work from spec to shipped against an explicit quality bar: code review, security audit and a real user-flow test before anything is called done.
 **Claude Agent SDK · TypeScript · orchestration**
 
-### [a11ygent](https://github.com/fletchert131-sudo/a11ygent) — EU accessibility-compliance platform
-Automated WCAG / European Accessibility Act auditing — crawls a site, evaluates against the standard, and produces a remediation report ahead of the EAA enforcement deadline.
-**Python · crawler · compliance engine**
+### Transfer Window · deterministic executive-move tracker
+Watches eight free primary sources (SEC 8-K filings, regulatory feeds, trade press) for executive moves, runs the candidates through keyboard-first human triage, and composes a branded weekly digest. No AI in the detection path by design; built to do the job of a £3,000+/yr subscription product.
+**TypeScript · Next.js · SEC full-text search · GDELT**
 
-### [Brand Intelligence Newsletter](https://github.com/fletchert131-sudo/brand-intelligence-newsletter) — AI news-monitoring digest
-Monitors coverage of named brands, enriches each article with Claude (relevance scoring, signal extraction), and ships a formatted HTML digest on schedule.
-**Python · Claude · Gmail SMTP**
+### a11ygent · EU accessibility-compliance platform
+Automated WCAG / European Accessibility Act auditing: crawls a site, evaluates it against the standard, and produces a remediation report ahead of the EAA enforcement deadline.
+**Python · crawler · compliance engine**
 
 ---
 
 ## How I build
 
-Every system follows a strict separation I call **Workflows · Agents · Tools**:
+Every system keeps a strict separation I call **Workflows · Agents · Tools**:
 
 | Layer | Role | Built with |
 |-------|------|-----------|
-| **Workflows** | Markdown SOPs that define *what* must happen | Versioned runbooks |
-| **Agents** | Reasoning, judgement, orchestration | Claude / Anthropic API |
+| **Workflows** | Versioned runbooks that define what must happen | Markdown SOPs |
+| **Agents** | Reasoning, judgement, orchestration | Claude |
 | **Tools** | Deterministic, testable execution | Python · TypeScript |
 
-Keeping reasoning out of the code path — and the code path out of the reasoning — is what makes these systems reliable enough to run in production without a human watching.
+Reported figures are reproducible because code computes them; the model never does. Approval gates sit in front of every action with a blast radius.
 
 ---
 
@@ -49,4 +51,4 @@ Keeping reasoning out of the code path — and the code path out of the reasonin
 
 ---
 
-<p align="center"><em>Building at the intersection of autonomous agents and real-world finance &amp; commercial intelligence. Open to consulting on AI-native systems.</em></p>
+<p align="center"><em>Bringing UK businesses into the light with AI. Engagement enquiries via <a href="https://pulsarai.co.uk">pulsarai.co.uk</a>.</em></p>
